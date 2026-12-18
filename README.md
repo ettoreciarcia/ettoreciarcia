@@ -31,6 +31,7 @@ ___
 
 | **Date**         | **Event Name**                                    | **Location**  | **Status**                                                                 |
 |------------------|---------------------------------------------------|---------------|---------------------------------------------------------------------------|
+| **October 2026**  | Linux Day                                        | Benevento     | [Speaker 🎤](https://ettoreciarcia.com/event/linux-day-2026/)            |
 | **November 2025** | Kubecon Atlanta                                  | Atlanta       | Attendee 🦻                                                               |
 | **October 2025**  | Linux Day                                        | Benevento     | [Speaker 🎤](https://ettoreciarcia.com/event/linux-day-2025/)            |
 | **October 2024**  | Linux Day                                        | Benevento     | [Speaker 🎤](https://ettoreciarcia.com/event/linux-day-2024/)            |
